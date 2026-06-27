@@ -15,6 +15,10 @@ class TestCalculator(unittest.TestCase):
     def test_substract(self):
         self.assertEqual(self.calc.substract(10, 5), 5)
         self.assertEqual(self.calc.substract(-1, -1), 0)
+        
+    def test_multiply(self):
+        self.assertEqual(self.calc.multiply(10, 5), 50)
+        self.assertEqual(self.calc.multiply(-1, -1), 1)
 
 if __name__ == '__main__':
     unittest.main()
