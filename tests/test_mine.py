@@ -11,6 +11,7 @@ class TestCalculator(unittest.TestCase):
     def test_add(self):
         self.assertEqual(self.calc.add(2, 3), 5)
         self.assertEqual(self.calc.add(-1, 1), 0)
+        self.assertEqual(self.calc.add(-1, 4), 3)
 
     def test_substract(self):
         self.assertEqual(self.calc.substract(10, 5), 5)
